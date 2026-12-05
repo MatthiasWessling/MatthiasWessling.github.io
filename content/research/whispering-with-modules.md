@@ -1,7 +1,7 @@
 +++
 title = 'Whispering with modules: coupling across membrane scales'
 date = '2026-12-05'
-draft = true
+draft = false
 summary = 'A research journey from stochastic pore fouling to communicating pores, fibres and modules, tracing how experiments and models reveal flow redistribution across scales.'
 abstract = 'Membrane fouling is often summarized as a rise in resistance. This research overview follows a broader question: how do local deposits alter flow in neighbouring pores, fibres and modules, and how can those interactions be observed and modelled? Work by students and collaborators connects stochastic pore models, microfluidic experiments, module design and imaging, and reduced-order hollow-fibre simulations.'
 authors = ['Matthias Wessling']
