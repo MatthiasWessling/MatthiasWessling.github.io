@@ -9,8 +9,8 @@ publication = 'Research overview'
 publication_year = '2026'
 paper_url = ''
 featured = true
-image = ''
-image_alt = ''
+image = '/images/blog/ink-whispering-with-modules.png'
+image_alt = 'Monochrome ink illustration linking fouled membrane pores, a hollow-fibre bundle and connected membrane modules, showing flow redistribution across scales'
 tags = ['membrane fouling', 'membrane modules', 'microfluidics', 'flow distribution', 'hollow fibres', 'multiscale modelling']
 +++
 
