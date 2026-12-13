@@ -2,10 +2,11 @@
 title = 'What a conductivity measurement misses in PEDOT:PSS'
 date = '2026-12-13'
 draft = false
-summary = 'Why did less conductive particles remove more salt? Four studies show how the architecture of PEDOT:PSS shapes electrode performance and cell growth.'
+summary = 'Minerva Symposium (Forschungszentrum Jülich, 14 Dec 2026): why did less conductive particles remove more salt? Four studies on how PEDOT:PSS architecture shapes electrode performance and cell growth.'
 abstract = 'We can spin an aqueous dispersion of PEDOT:PSS into a hollow cathode, form it into porous particles or draw it into aligned microfibres. Each route gives us a different way to control the properties that matter in use. In four studies, we followed how electrical contacts, pore size and fibre geometry influence desalination, peroxide production and the way cells grow.'
 authors = ['Matthias Wessling']
 publication = 'Research overview'
+presentation = 'Minerva Symposium, Forschungszentrum Jülich, 14 December 2026'
 publication_year = '2026'
 paper_url = ''
 featured = true

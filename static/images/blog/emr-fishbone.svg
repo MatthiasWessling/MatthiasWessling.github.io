@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 520" role="img" aria-labelledby="title desc">
+  <title id="title">Electrochemical membrane reactor development fishbone</title>
+  <desc id="desc">Ishikawa diagram with nine development bones feeding a central cell-architecture integrator and an EMR spine.</desc>
+  <style>
+    .spine { stroke:#1a1a1a; stroke-width:3; fill:none; }
+    .bone { stroke:#1a1a1a; stroke-width:2; fill:none; }
+    .rib { stroke:#444; stroke-width:1.2; fill:none; }
+    .head { fill:#1a1a1a; }
+    .label { font-family: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif; fill:#1a1a1a; }
+    .small { font-size:13px; }
+    .tiny { font-size:11px; fill:#333; }
+    .center { font-size:14px; font-weight:700; }
+    .headtext { font-size:16px; font-weight:700; fill:#fff; }
+    .sub { font-size:11px; fill:#555; }
+    a { cursor:pointer; }
+    a:hover .chip { fill:#f0f0f0; }
+    .chip { fill:#fff; stroke:#1a1a1a; stroke-width:1.2; }
+    .chip-f { fill:#1a1a1a; }
+    .chip-f-text { fill:#fff; }
+  </style>
+
+  <!-- spine -->
+  <line class="spine" x1="60" y1="260" x2="880" y2="260"/>
+  <polygon class="head" points="880,230 980,260 880,290"/>
+  <text class="label headtext" x="900" y="266">EMR</text>
+  <text class="label sub" x="60" y="250">development causes</text>
+
+  <!-- central F marker on spine -->
+  <a href="#bone-f-cell-architecture--manufacturing">
+    <rect class="chip-f" x="470" y="242" width="168" height="36" rx="4"/>
+    <text class="label center chip-f-text" x="478" y="265">F Cell architecture</text>
+  </a>
+
+  <!-- upper bones -->
+  <line class="bone" x1="180" y1="260" x2="180" y2="70"/>
+  <line class="bone" x1="340" y1="260" x2="340" y2="70"/>
+  <line class="bone" x1="700" y1="260" x2="700" y2="70"/>
+  <line class="bone" x1="820" y1="260" x2="820" y2="110"/>
+
+  <!-- lower bones -->
+  <line class="bone" x1="180" y1="260" x2="180" y2="450"/>
+  <line class="bone" x1="340" y1="260" x2="340" y2="450"/>
+  <line class="bone" x1="700" y1="260" x2="700" y2="450"/>
+  <line class="bone" x1="820" y1="260" x2="820" y2="410"/>
+
+  <!-- angled ribs toward spine for classical fishbone look -->
+  <line class="rib" x1="120" y1="120" x2="180" y2="180"/>
+  <line class="rib" x1="280" y1="120" x2="340" y2="180"/>
+  <line class="rib" x1="640" y1="120" x2="700" y2="180"/>
+  <line class="rib" x1="760" y1="140" x2="820" y2="190"/>
+  <line class="rib" x1="120" y1="400" x2="180" y2="340"/>
+  <line class="rib" x1="280" y1="400" x2="340" y2="340"/>
+  <line class="rib" x1="640" y1="400" x2="700" y2="340"/>
+  <line class="rib" x1="760" y1="380" x2="820" y2="330"/>
+
+  <!-- labels upper -->
+  <a href="#bone-a-membranes--bipolar-junctions">
+    <rect class="chip" x="70" y="48" width="220" height="34" rx="4"/>
+    <text class="label small" x="82" y="70">A Membranes &amp; BPM</text>
+  </a>
+  <a href="#bone-b-electrodes--gas-diffusion-architectures">
+    <rect class="chip" x="230" y="48" width="220" height="34" rx="4"/>
+    <text class="label small" x="242" y="70">B Electrodes / GDEs</text>
+  </a>
+  <a href="#bone-c-catalysts--reaction-selectivity">
+    <rect class="chip" x="590" y="48" width="220" height="34" rx="4"/>
+    <text class="label small" x="602" y="70">C Catalysts / selectivity</text>
+  </a>
+  <a href="#bone-g-observe--model">
+    <rect class="chip" x="730" y="88" width="200" height="34" rx="4"/>
+    <text class="label small" x="742" y="110">G Observe &amp; model</text>
+  </a>
+
+  <!-- labels lower -->
+  <a href="#bone-d-coupled-transport-multiphase--ionic">
+    <rect class="chip" x="70" y="438" width="220" height="34" rx="4"/>
+    <text class="label small" x="82" y="460">D Coupled transport</text>
+  </a>
+  <a href="#bone-e-electrolytes">
+    <rect class="chip" x="230" y="438" width="220" height="34" rx="4"/>
+    <text class="label small" x="242" y="460">E Electrolytes</text>
+  </a>
+  <a href="#bone-h-process-integration--paired-reactions">
+    <rect class="chip" x="590" y="438" width="220" height="34" rx="4"/>
+    <text class="label small" x="602" y="460">H Process integration</text>
+  </a>
+  <a href="#bone-i-scale-up-durability--systems">
+    <rect class="chip" x="730" y="398" width="200" height="34" rx="4"/>
+    <text class="label small" x="742" y="420">I Scale-up / systems</text>
+  </a>
+
+  <text class="label tiny" x="470" y="300">central integrator</text>
+</svg>

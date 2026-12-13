@@ -1,19 +1,91 @@
 {
   "author_id": "A5031459065",
   "orcid": "0000-0002-7874-5315",
-  "since_year": 2025,
+  "since_year": 2024,
   "types": [
     "article",
     "review"
   ],
-  "fetched": 54,
+  "fetched": 94,
   "dry_run": false,
   "overwrite": false,
-  "created": 2,
+  "created": 9,
   "updated": 0,
-  "skipped": 52,
+  "skipped": 85,
   "preserved": 0,
   "publications": [
+    {
+      "openalex_id": "W7248808526",
+      "doi": "10.1038/s41598-026-82625-0",
+      "title": "Dynamic microfluidic culture enhances ATP-based viability and proliferation of 3D tumor models for pancreatic ductal adenocarcinoma and cholangiocellular carcinoma",
+      "publication_year": 2026,
+      "journal": "Scientific Reports",
+      "slug": "10-1038-s41598-026-82625-0"
+    },
+    {
+      "openalex_id": "W7242483491",
+      "doi": "10.1016/j.jpowsour.2026.242076",
+      "title": "Carbon black addition modulates mass transport, proton conduction, and apparent kinetics in IrOx-based PEM water electrolysis anodes",
+      "publication_year": 2026,
+      "journal": "Journal of Power Sources",
+      "slug": "10-1016-j-jpowsour-2026-242076"
+    },
+    {
+      "openalex_id": "W7203611318",
+      "doi": "10.1016/j.cej.2026.185166",
+      "title": "Additive manufacturing of electrochemical reactors for diluted and disperse reactants",
+      "publication_year": 2026,
+      "journal": "Chemical Engineering Journal",
+      "slug": "10-1016-j-cej-2026-185166"
+    },
+    {
+      "openalex_id": "W7241671341",
+      "doi": "10.3390/met16121307",
+      "title": "An Integrated Lithium-Focused Recycling Process for Lithium-Ion Batteries Combining Wet Shredding, Organic Acid Leaching, Electrochemical Membrane Separation, and Reactive Precipitation",
+      "publication_year": 2026,
+      "journal": "Metals",
+      "slug": "10-3390-met16121307"
+    },
+    {
+      "openalex_id": "W7225295526",
+      "doi": "10.1002/elsa.70045",
+      "title": "Critical Assessment of Pulsed Current Strategies for Electrochemical CO 2 Reduction in Gas Diffusion Electrode Flow Cells",
+      "publication_year": 2026,
+      "journal": "Electrochemical Science Advances",
+      "slug": "10-1002-elsa-70045"
+    },
+    {
+      "openalex_id": "W7225403033",
+      "doi": "10.1002/celc.70343",
+      "title": "Metal\u2013Organic Decomposition Ink\u2010Derived Cu Foams Enable High Formate Selectivity and Methanol Conversion",
+      "publication_year": 2026,
+      "journal": "ChemElectroChem",
+      "slug": "10-1002-celc-70343"
+    },
+    {
+      "openalex_id": "W7225153572",
+      "doi": "10.1016/j.memsci.2026.126311",
+      "title": "Multi-observable experiment-simulation validation of electroconvection at corrugated ion-exchange membranes",
+      "publication_year": 2026,
+      "journal": "Journal of Membrane Science",
+      "slug": "10-1016-j-memsci-2026-126311"
+    },
+    {
+      "openalex_id": "W7235992709",
+      "doi": "10.1016/j.elecom.2026.108274",
+      "title": "A bipolar-membrane-coupled flow-electrode ion shuttle for sodium sulfate splitting",
+      "publication_year": 2026,
+      "journal": "Electrochemistry Communications",
+      "slug": "10-1016-j-elecom-2026-108274"
+    },
+    {
+      "openalex_id": "W7224105255",
+      "doi": "10.1002/celc.70333",
+      "title": "Engineering Mass Transport for Scalable Acidic Nitrate\u2010to\u2010Ammonia Electrolysis in a Continuous Flow Reactor",
+      "publication_year": 2026,
+      "journal": "ChemElectroChem",
+      "slug": "10-1002-celc-70333"
+    },
     {
       "openalex_id": "W7223110280",
       "doi": "10.1002/elsa.70044",
@@ -159,22 +231,6 @@
       "slug": "10-1016-j-desal-2026-119961"
     },
     {
-      "openalex_id": "W7124687663",
-      "doi": "10.1002/adsu.70365",
-      "title": "Electro\u2010Conductive Silver\u2010Coated Polyamide\u2010Imide Membranes for Sustainable Water Treatment (Adv. Sustainable Syst. 1/2026)",
-      "publication_year": 2026,
-      "journal": "Advanced Sustainable Systems",
-      "slug": "10-1002-adsu-70365"
-    },
-    {
-      "openalex_id": "W7126087565",
-      "doi": "10.18154/rwth-2026-01051",
-      "title": "Electro-Conductive Silver-Coated Polyamide-Imide Membranes for Sustainable Water Treatment",
-      "publication_year": 2026,
-      "journal": "Advanced Sustainable Systems",
-      "slug": "10-18154-rwth-2026-01051"
-    },
-    {
       "openalex_id": "W7165370456",
       "doi": "10.18154/rwth-2026-05946",
       "title": "Flow distribution in single-use intravenous in-line membrane filters",
@@ -189,6 +245,14 @@
       "publication_year": 2025,
       "journal": "Advanced Membranes",
       "slug": "10-1016-j-advmem-2025-100193"
+    },
+    {
+      "openalex_id": "W4414688255",
+      "doi": "10.1039/d5ee01732g",
+      "title": "An ecosystem of carbon dioxide removal reviews \u2013 part 1: direct air CO 2 capture and storage",
+      "publication_year": 2025,
+      "journal": "Energy & Environmental Science",
+      "slug": "10-1039-d5ee01732g"
     },
     {
       "openalex_id": "W4415989521",
@@ -243,7 +307,7 @@
       "doi": "10.1016/j.cherd.2025.09.009",
       "title": "Multi-species ion exchange model with competitive adsorption for iron removal in PEM water electrolysis",
       "publication_year": 2025,
-      "journal": "Process Safety and Environmental Protection",
+      "journal": "Chemical Engineering Research and Design",
       "slug": "10-1016-j-cherd-2025-09-009"
     },
     {
@@ -407,54 +471,355 @@
       "slug": "10-1038-s44286-025-00172-3"
     },
     {
-      "openalex_id": "W4414688255",
-      "doi": "10.1039/d5ee01732g",
-      "title": "An ecosystem of carbon dioxide removal reviews \u2013 part 1: direct air CO 2 capture and storage",
-      "publication_year": 2025,
-      "journal": "Energy & Environmental Science",
-      "slug": "10-1039-d5ee01732g"
-    },
-    {
-      "openalex_id": "W7124422640",
-      "doi": "10.18154/rwth-2025-10332",
-      "title": "Fabrication and property modification of free-standing PSS/PDADMAC ultra- and microfiltration membranes by incorporating cellulosic additives",
-      "publication_year": 2025,
-      "journal": "Journal of Membrane Science Letters",
-      "slug": "10-18154-rwth-2025-10332"
-    },
-    {
-      "openalex_id": "W7125807231",
-      "doi": "10.34734/fzj-2026-01123",
-      "title": "Comparative Review of High\u2010 and Low\u2010Temperature Electrochemical Ammonia Synthesis",
-      "publication_year": 2025,
-      "journal": "JuSER Publikationsportal",
-      "slug": "10-34734-fzj-2026-01123"
-    },
-    {
       "openalex_id": "W7125838293",
       "doi": "10.34734/fzj-2026-01114",
       "title": "Multi-species ion exchange model with competitive adsorption for iron removal in PEM water electrolysis",
       "publication_year": 2025,
-      "journal": "Process Safety and Environmental Protection",
+      "journal": "JuSER Publikationsportal",
       "slug": "10-34734-fzj-2026-01114"
     },
     {
-      "openalex_id": "W7126177486",
-      "doi": "10.18154/rwth-2025-07135",
-      "title": "Visualization of CO formation at the triple-phase boundary in gas diffusion electrodes for ecCO2RR",
-      "publication_year": 2025,
-      "journal": "Chem",
-      "slug": "10-18154-rwth-2025-07135"
+      "openalex_id": "W4405454747",
+      "doi": "10.1016/j.cej.2024.158374",
+      "title": "Electrochemical oxidation of 5-hydroxymethylfurfural with flow electrodes: A novel approach for continuous synthesis of 2,5-furandicarboxylic acid",
+      "publication_year": 2024,
+      "journal": "Chemical Engineering Journal",
+      "slug": "10-1016-j-cej-2024-158374"
+    },
+    {
+      "openalex_id": "W4404959348",
+      "doi": "10.1016/j.memsci.2024.123555",
+      "title": "Stabilization of electroconvective vortices by membrane corrugation: Thresholds, transitions, and impacts on ion transport",
+      "publication_year": 2024,
+      "journal": "Journal of Membrane Science",
+      "slug": "10-1016-j-memsci-2024-123555"
+    },
+    {
+      "openalex_id": "W4404603353",
+      "doi": "10.1002/smll.202407311",
+      "title": "Hierarchically Structured and Tunable Hydrogel Patches: Design, Characterization, and Application",
+      "publication_year": 2024,
+      "journal": "Small",
+      "slug": "10-1002-smll-202407311"
+    },
+    {
+      "openalex_id": "W4404390062",
+      "doi": "10.1002/adhm.202403111",
+      "title": "Enhanced Hemodynamics of Anisometric TPMS Topology Reduce Blood Clotting in 3D Printed Blood Contactors",
+      "publication_year": 2024,
+      "journal": "Advanced Healthcare Materials",
+      "slug": "10-1002-adhm-202403111"
+    },
+    {
+      "openalex_id": "W4404326025",
+      "doi": "10.1002/smll.202404183",
+      "title": "Cell Adhesion and Local Cytokine Control on Protein\u2010Functionalized PNIPAM\u2010co\u2010AAc Hydrogel Microcarriers",
+      "publication_year": 2024,
+      "journal": "Small",
+      "slug": "10-1002-smll-202404183"
+    },
+    {
+      "openalex_id": "W4403895783",
+      "doi": "10.1002/adsu.202400398",
+      "title": "Toward Continuous Electrochemical Synthesis of Ferrate",
+      "publication_year": 2024,
+      "journal": "Advanced Sustainable Systems",
+      "slug": "10-1002-adsu-202400398"
+    },
+    {
+      "openalex_id": "W4403783141",
+      "doi": "10.1021/acssuschemeng.4c04754",
+      "title": "Membrane Matters in Paired Electrolysis: Synthesis of 2,5-Furandicarboxylic Acid and 2-Butanone",
+      "publication_year": 2024,
+      "journal": "ACS Sustainable Chemistry & Engineering",
+      "slug": "10-1021-acssuschemeng-4c04754"
+    },
+    {
+      "openalex_id": "W4403526587",
+      "doi": "10.1016/j.seppur.2024.130083",
+      "title": "Removal of emerging contaminants from water using novel electroconductive membranes in a hybrid membrane distillation and electro-Fenton process",
+      "publication_year": 2024,
+      "journal": "Separation and Purification Technology",
+      "slug": "10-1016-j-seppur-2024-130083"
+    },
+    {
+      "openalex_id": "W4403280230",
+      "doi": "10.1016/j.desal.2024.118170",
+      "title": "Unraveling the ion transport through top and wall coated polyelectrolyte membrane pores",
+      "publication_year": 2024,
+      "journal": "Desalination",
+      "slug": "10-1016-j-desal-2024-118170"
+    },
+    {
+      "openalex_id": "W4402981979",
+      "doi": "10.1016/j.memsci.2024.123371",
+      "title": "Microscale insights into deep bed membrane filtration: Influence of internal surface roughness",
+      "publication_year": 2024,
+      "journal": "Journal of Membrane Science",
+      "slug": "10-1016-j-memsci-2024-123371"
+    },
+    {
+      "openalex_id": "W4402668760",
+      "doi": "10.1016/j.memsci.2024.123356",
+      "title": "Open and FAIR data for nanofiltration in organic media: A unified approach",
+      "publication_year": 2024,
+      "journal": "Journal of Membrane Science",
+      "slug": "10-1016-j-memsci-2024-123356"
+    },
+    {
+      "openalex_id": "W4401554086",
+      "doi": "10.1039/d4sm00734d",
+      "title": "Transport and clogging dynamics of flexible rods in pore constrictions",
+      "publication_year": 2024,
+      "journal": "Soft Matter",
+      "slug": "10-1039-d4sm00734d"
+    },
+    {
+      "openalex_id": "W4399738857",
+      "doi": "10.1002/anie.202406924",
+      "title": "Dynamics of the Boundary Layer in Pulsed CO2 Electrolysis",
+      "publication_year": 2024,
+      "journal": "Angewandte Chemie International Edition",
+      "slug": "10-1002-anie-202406924"
+    },
+    {
+      "openalex_id": "W4399742751",
+      "doi": "10.1002/ange.202406924",
+      "title": "Dynamics of the Boundary Layer in Pulsed CO2 Electrolysis",
+      "publication_year": 2024,
+      "journal": "Angewandte Chemie",
+      "slug": "10-1002-ange-202406924"
+    },
+    {
+      "openalex_id": "W4400129503",
+      "doi": "10.1021/acsami.4c04641",
+      "title": "Unveiling the Role of PTFE Surface Coverage on Controlling Gas Diffusion Layer Water Content",
+      "publication_year": 2024,
+      "journal": "ACS Applied Materials & Interfaces",
+      "slug": "10-1021-acsami-4c04641"
+    },
+    {
+      "openalex_id": "W4399558745",
+      "doi": "10.1016/j.memsci.2024.122988",
+      "title": "Temporal resistance fluctuations during the initial filtration period of colloidal matter filtration",
+      "publication_year": 2024,
+      "journal": "Journal of Membrane Science",
+      "slug": "10-1016-j-memsci-2024-122988"
+    },
+    {
+      "openalex_id": "W4399284775",
+      "doi": "10.1016/j.electacta.2024.144533",
+      "title": "Advancing hydrogen peroxide electro-generation: Selective production at high rates in a flow-through module",
+      "publication_year": 2024,
+      "journal": "Electrochimica Acta",
+      "slug": "10-1016-j-electacta-2024-144533"
+    },
+    {
+      "openalex_id": "W4396921591",
+      "doi": "10.1016/j.joule.2024.04.004",
+      "title": "Electrochemical urea synthesis",
+      "publication_year": 2024,
+      "journal": "Joule",
+      "slug": "10-1016-j-joule-2024-04-004"
+    },
+    {
+      "openalex_id": "W4396738485",
+      "doi": "10.1016/j.jece.2024.112995",
+      "title": "Bubble-less photocatalytic ozonation with ceramic membranes and static mixers enhances the total organic carbon removal and degradation of iodinated X-ray contrast agents",
+      "publication_year": 2024,
+      "journal": "Journal of environmental chemical engineering",
+      "slug": "10-1016-j-jece-2024-112995"
+    },
+    {
+      "openalex_id": "W4396705077",
+      "doi": "10.1021/acsami.4c02799",
+      "title": "Pure-Water-Fed Forward-Bias Bipolar Membrane CO2 Electrolyzer",
+      "publication_year": 2024,
+      "journal": "ACS Applied Materials & Interfaces",
+      "slug": "10-1021-acsami-4c02799"
+    },
+    {
+      "openalex_id": "W4394807174",
+      "doi": "10.1016/j.desal.2024.117595",
+      "title": "Comparison of current collector architectures for Flow-electrode Capacitive Deionization",
+      "publication_year": 2024,
+      "journal": "Desalination",
+      "slug": "10-1016-j-desal-2024-117595"
+    },
+    {
+      "openalex_id": "W4394689441",
+      "doi": "10.1016/j.memsci.2024.122753",
+      "title": "On the geometry and material stability of tubular PVDF-TiO2 static mixer membrane contactors for photocatalytic ozonation of micropollutants",
+      "publication_year": 2024,
+      "journal": "Journal of Membrane Science",
+      "slug": "10-1016-j-memsci-2024-122753"
+    },
+    {
+      "openalex_id": "W4392628199",
+      "doi": "10.1002/marc.202300680",
+      "title": "Porous Anisometric PNIPAM Microgels: Tailored Porous Structure and Thermal Response",
+      "publication_year": 2024,
+      "journal": "Macromolecular Rapid Communications",
+      "slug": "10-1002-marc-202300680"
+    },
+    {
+      "openalex_id": "W4393072460",
+      "doi": "10.1002/adfm.202401970",
+      "title": "Electro\u2010Conductive Ti 3 C 2 MXene Multilayered Membranes: Dye Removal and Antifouling Performance",
+      "publication_year": 2024,
+      "journal": "Advanced Functional Materials",
+      "slug": "10-1002-adfm-202401970"
+    },
+    {
+      "openalex_id": "W4392647121",
+      "doi": "10.1016/j.cej.2024.150031",
+      "title": "A continuous flow reactor for tubular gas diffusion electrodes",
+      "publication_year": 2024,
+      "journal": "Chemical Engineering Journal",
+      "slug": "10-1016-j-cej-2024-150031"
+    },
+    {
+      "openalex_id": "W4392246896",
+      "doi": "10.1016/j.ces.2024.119924",
+      "title": "Modeling of tubular membrane contactors for ozonation of water reveals reduced bromate formation with static mixers",
+      "publication_year": 2024,
+      "journal": "Chemical Engineering Science",
+      "slug": "10-1016-j-ces-2024-119924"
+    },
+    {
+      "openalex_id": "W4392098874",
+      "doi": "10.1103/physrevfluids.9.023701",
+      "title": "Measurement of an eddy diffusivity for chaotic electroconvection using combined computational and experimental techniques",
+      "publication_year": 2024,
+      "journal": "Physical Review Fluids",
+      "slug": "10-1103-physrevfluids-9-023701"
+    },
+    {
+      "openalex_id": "W4392104793",
+      "doi": "10.1002/admt.202301535",
+      "title": "A Microfluidic Perfusion Culture Setup to Investigate Cell Migration in 3D Constrictions",
+      "publication_year": 2024,
+      "journal": "Advanced Materials Technologies",
+      "slug": "10-1002-admt-202301535"
+    },
+    {
+      "openalex_id": "W4392035906",
+      "doi": "10.1002/smll.202310427",
+      "title": "Spatio\u2010Temporal Electrowetting and Reaction Monitoring in Microfluidic Gas Diffusion Electrode Elucidates Mass Transport Limitations",
+      "publication_year": 2024,
+      "journal": "Small",
+      "slug": "10-1002-smll-202310427"
+    },
+    {
+      "openalex_id": "W4391730925",
+      "doi": "10.1016/j.jwpe.2024.104954",
+      "title": "Flow-electrode capacitive deionization (FCDI) with microfiltration membranes for water reclamation from highly saline and dye-polluted wastewater",
+      "publication_year": 2024,
+      "journal": "Journal of Water Process Engineering",
+      "slug": "10-1016-j-jwpe-2024-104954"
+    },
+    {
+      "openalex_id": "W4391364092",
+      "doi": "10.1016/j.desal.2024.117313",
+      "title": "Flow electrode capacitive deionization with iron-based redox electrolyte",
+      "publication_year": 2024,
+      "journal": "Desalination",
+      "slug": "10-1016-j-desal-2024-117313"
+    },
+    {
+      "openalex_id": "W4391143223",
+      "doi": "10.1007/s11242-023-02051-y",
+      "title": "Convective Drying of Porous Media: Comparison of Phase-Field Simulations with Microfluidic Experiments",
+      "publication_year": 2024,
+      "journal": "Transport in Porous Media",
+      "slug": "10-1007-s11242-023-02051-y"
+    },
+    {
+      "openalex_id": "W4390967350",
+      "doi": "10.1016/j.cej.2024.148749",
+      "title": "Coupled optical-electric monitoring of charge percolation events in carbon flow-electrodes",
+      "publication_year": 2024,
+      "journal": "Chemical Engineering Journal",
+      "slug": "10-1016-j-cej-2024-148749"
+    },
+    {
+      "openalex_id": "W4390603482",
+      "doi": "10.1007/s43938-023-00039-0",
+      "title": "Foam control in biotechnological processes\u2014challenges and opportunities",
+      "publication_year": 2024,
+      "journal": "Discover Chemical Engineering",
+      "slug": "10-1007-s43938-023-00039-0"
+    },
+    {
+      "openalex_id": "W4390571171",
+      "doi": "10.1016/j.electacta.2023.143755",
+      "title": "Tubular and bio-based carbons as binder-free gas diffusion electrodes for heterogeneous electro-Fenton to remove micropollutants",
+      "publication_year": 2024,
+      "journal": "Electrochimica Acta",
+      "slug": "10-1016-j-electacta-2023-143755"
+    },
+    {
+      "openalex_id": "W4390510636",
+      "doi": "10.1021/acs.macromol.3c01915",
+      "title": "In Situ Visualization of Polymerization-Induced Phase Separation for 3D-Printing of Porous Architectures",
+      "publication_year": 2024,
+      "journal": "Macromolecules",
+      "slug": "10-1021-acs-macromol-3c01915"
     }
   ],
   "actions": [
     {
       "action": "create",
+      "slug": "10-1038-s41598-026-82625-0",
+      "title": "Dynamic microfluidic culture enhances ATP-based viability and proliferation of 3D tumor models for pancreatic ductal adenocarcinoma and cholangiocellular carcinoma"
+    },
+    {
+      "action": "create",
+      "slug": "10-1016-j-jpowsour-2026-242076",
+      "title": "Carbon black addition modulates mass transport, proton conduction, and apparent kinetics in IrOx-based PEM water electrolysis anodes"
+    },
+    {
+      "action": "create",
+      "slug": "10-1016-j-cej-2026-185166",
+      "title": "Additive manufacturing of electrochemical reactors for diluted and disperse reactants"
+    },
+    {
+      "action": "create",
+      "slug": "10-3390-met16121307",
+      "title": "An Integrated Lithium-Focused Recycling Process for Lithium-Ion Batteries Combining Wet Shredding, Organic Acid Leaching, Electrochemical Membrane Separation, and Reactive Precipitation"
+    },
+    {
+      "action": "create",
+      "slug": "10-1002-elsa-70045",
+      "title": "Critical Assessment of Pulsed Current Strategies for Electrochemical CO 2 Reduction in Gas Diffusion Electrode Flow Cells"
+    },
+    {
+      "action": "create",
+      "slug": "10-1002-celc-70343",
+      "title": "Metal\u2013Organic Decomposition Ink\u2010Derived Cu Foams Enable High Formate Selectivity and Methanol Conversion"
+    },
+    {
+      "action": "create",
+      "slug": "10-1016-j-memsci-2026-126311",
+      "title": "Multi-observable experiment-simulation validation of electroconvection at corrugated ion-exchange membranes"
+    },
+    {
+      "action": "create",
+      "slug": "10-1016-j-elecom-2026-108274",
+      "title": "A bipolar-membrane-coupled flow-electrode ion shuttle for sodium sulfate splitting"
+    },
+    {
+      "action": "create",
+      "slug": "10-1002-celc-70333",
+      "title": "Engineering Mass Transport for Scalable Acidic Nitrate\u2010to\u2010Ammonia Electrolysis in a Continuous Flow Reactor"
+    },
+    {
+      "action": "skip-exists",
       "slug": "10-1002-elsa-70044",
       "title": "Quantitative Mapping of Local Mass Transfer Based on Thin\u2010Film Interference in Electrodeposited Copper Oxide Films"
     },
     {
-      "action": "create",
+      "action": "skip-exists",
       "slug": "10-1002-ache-70016",
       "title": "Engineering Strategies for Stable Electrochemical Decarboxylation of Carboxylic Acid in Zero\u2010Gap Flow Cells"
     },
@@ -540,16 +905,6 @@
     },
     {
       "action": "skip-exists",
-      "slug": "10-1002-adsu-70365",
-      "title": "Electro\u2010Conductive Silver\u2010Coated Polyamide\u2010Imide Membranes for Sustainable Water Treatment (Adv. Sustainable Syst. 1/2026)"
-    },
-    {
-      "action": "skip-exists",
-      "slug": "10-18154-rwth-2026-01051",
-      "title": "Electro-Conductive Silver-Coated Polyamide-Imide Membranes for Sustainable Water Treatment"
-    },
-    {
-      "action": "skip-exists",
       "slug": "10-18154-rwth-2026-05946",
       "title": "Flow distribution in single-use intravenous in-line membrane filters"
     },
@@ -557,6 +912,11 @@
       "action": "skip-exists",
       "slug": "10-1016-j-advmem-2025-100193",
       "title": "Molecular fractionation with poly(ether ether ketone) hollow fibers"
+    },
+    {
+      "action": "skip-exists",
+      "slug": "10-1039-d5ee01732g",
+      "title": "An ecosystem of carbon dioxide removal reviews \u2013 part 1: direct air CO 2 capture and storage"
     },
     {
       "action": "skip-exists",
@@ -695,28 +1055,188 @@
     },
     {
       "action": "skip-exists",
-      "slug": "10-1039-d5ee01732g",
-      "title": "An ecosystem of carbon dioxide removal reviews \u2013 part 1: direct air CO 2 capture and storage"
-    },
-    {
-      "action": "skip-exists",
-      "slug": "10-18154-rwth-2025-10332",
-      "title": "Fabrication and property modification of free-standing PSS/PDADMAC ultra- and microfiltration membranes by incorporating cellulosic additives"
-    },
-    {
-      "action": "skip-exists",
-      "slug": "10-34734-fzj-2026-01123",
-      "title": "Comparative Review of High\u2010 and Low\u2010Temperature Electrochemical Ammonia Synthesis"
-    },
-    {
-      "action": "skip-exists",
       "slug": "10-34734-fzj-2026-01114",
       "title": "Multi-species ion exchange model with competitive adsorption for iron removal in PEM water electrolysis"
     },
     {
       "action": "skip-exists",
-      "slug": "10-18154-rwth-2025-07135",
-      "title": "Visualization of CO formation at the triple-phase boundary in gas diffusion electrodes for ecCO2RR"
+      "slug": "10-1016-j-cej-2024-158374",
+      "title": "Electrochemical oxidation of 5-hydroxymethylfurfural with flow electrodes: A novel approach for continuous synthesis of 2,5-furandicarboxylic acid"
+    },
+    {
+      "action": "skip-exists",
+      "slug": "10-1016-j-memsci-2024-123555",
+      "title": "Stabilization of electroconvective vortices by membrane corrugation: Thresholds, transitions, and impacts on ion transport"
+    },
+    {
+      "action": "skip-exists",
+      "slug": "10-1002-smll-202407311",
+      "title": "Hierarchically Structured and Tunable Hydrogel Patches: Design, Characterization, and Application"
+    },
+    {
+      "action": "skip-exists",
+      "slug": "10-1002-adhm-202403111",
+      "title": "Enhanced Hemodynamics of Anisometric TPMS Topology Reduce Blood Clotting in 3D Printed Blood Contactors"
+    },
+    {
+      "action": "skip-exists",
+      "slug": "10-1002-smll-202404183",
+      "title": "Cell Adhesion and Local Cytokine Control on Protein\u2010Functionalized PNIPAM\u2010co\u2010AAc Hydrogel Microcarriers"
+    },
+    {
+      "action": "skip-exists",
+      "slug": "10-1002-adsu-202400398",
+      "title": "Toward Continuous Electrochemical Synthesis of Ferrate"
+    },
+    {
+      "action": "skip-exists",
+      "slug": "10-1021-acssuschemeng-4c04754",
+      "title": "Membrane Matters in Paired Electrolysis: Synthesis of 2,5-Furandicarboxylic Acid and 2-Butanone"
+    },
+    {
+      "action": "skip-exists",
+      "slug": "10-1016-j-seppur-2024-130083",
+      "title": "Removal of emerging contaminants from water using novel electroconductive membranes in a hybrid membrane distillation and electro-Fenton process"
+    },
+    {
+      "action": "skip-exists",
+      "slug": "10-1016-j-desal-2024-118170",
+      "title": "Unraveling the ion transport through top and wall coated polyelectrolyte membrane pores"
+    },
+    {
+      "action": "skip-exists",
+      "slug": "10-1016-j-memsci-2024-123371",
+      "title": "Microscale insights into deep bed membrane filtration: Influence of internal surface roughness"
+    },
+    {
+      "action": "skip-exists",
+      "slug": "10-1016-j-memsci-2024-123356",
+      "title": "Open and FAIR data for nanofiltration in organic media: A unified approach"
+    },
+    {
+      "action": "skip-exists",
+      "slug": "10-1039-d4sm00734d",
+      "title": "Transport and clogging dynamics of flexible rods in pore constrictions"
+    },
+    {
+      "action": "skip-exists",
+      "slug": "10-1002-anie-202406924",
+      "title": "Dynamics of the Boundary Layer in Pulsed CO2 Electrolysis"
+    },
+    {
+      "action": "skip-exists",
+      "slug": "10-1002-ange-202406924",
+      "title": "Dynamics of the Boundary Layer in Pulsed CO2 Electrolysis"
+    },
+    {
+      "action": "skip-exists",
+      "slug": "10-1021-acsami-4c04641",
+      "title": "Unveiling the Role of PTFE Surface Coverage on Controlling Gas Diffusion Layer Water Content"
+    },
+    {
+      "action": "skip-exists",
+      "slug": "10-1016-j-memsci-2024-122988",
+      "title": "Temporal resistance fluctuations during the initial filtration period of colloidal matter filtration"
+    },
+    {
+      "action": "skip-exists",
+      "slug": "10-1016-j-electacta-2024-144533",
+      "title": "Advancing hydrogen peroxide electro-generation: Selective production at high rates in a flow-through module"
+    },
+    {
+      "action": "skip-exists",
+      "slug": "10-1016-j-joule-2024-04-004",
+      "title": "Electrochemical urea synthesis"
+    },
+    {
+      "action": "skip-exists",
+      "slug": "10-1016-j-jece-2024-112995",
+      "title": "Bubble-less photocatalytic ozonation with ceramic membranes and static mixers enhances the total organic carbon removal and degradation of iodinated X-ray contrast agents"
+    },
+    {
+      "action": "skip-exists",
+      "slug": "10-1021-acsami-4c02799",
+      "title": "Pure-Water-Fed Forward-Bias Bipolar Membrane CO2 Electrolyzer"
+    },
+    {
+      "action": "skip-exists",
+      "slug": "10-1016-j-desal-2024-117595",
+      "title": "Comparison of current collector architectures for Flow-electrode Capacitive Deionization"
+    },
+    {
+      "action": "skip-exists",
+      "slug": "10-1016-j-memsci-2024-122753",
+      "title": "On the geometry and material stability of tubular PVDF-TiO2 static mixer membrane contactors for photocatalytic ozonation of micropollutants"
+    },
+    {
+      "action": "skip-exists",
+      "slug": "10-1002-marc-202300680",
+      "title": "Porous Anisometric PNIPAM Microgels: Tailored Porous Structure and Thermal Response"
+    },
+    {
+      "action": "skip-exists",
+      "slug": "10-1002-adfm-202401970",
+      "title": "Electro\u2010Conductive Ti 3 C 2 MXene Multilayered Membranes: Dye Removal and Antifouling Performance"
+    },
+    {
+      "action": "skip-exists",
+      "slug": "10-1016-j-cej-2024-150031",
+      "title": "A continuous flow reactor for tubular gas diffusion electrodes"
+    },
+    {
+      "action": "skip-exists",
+      "slug": "10-1016-j-ces-2024-119924",
+      "title": "Modeling of tubular membrane contactors for ozonation of water reveals reduced bromate formation with static mixers"
+    },
+    {
+      "action": "skip-exists",
+      "slug": "10-1103-physrevfluids-9-023701",
+      "title": "Measurement of an eddy diffusivity for chaotic electroconvection using combined computational and experimental techniques"
+    },
+    {
+      "action": "skip-exists",
+      "slug": "10-1002-admt-202301535",
+      "title": "A Microfluidic Perfusion Culture Setup to Investigate Cell Migration in 3D Constrictions"
+    },
+    {
+      "action": "skip-exists",
+      "slug": "10-1002-smll-202310427",
+      "title": "Spatio\u2010Temporal Electrowetting and Reaction Monitoring in Microfluidic Gas Diffusion Electrode Elucidates Mass Transport Limitations"
+    },
+    {
+      "action": "skip-exists",
+      "slug": "10-1016-j-jwpe-2024-104954",
+      "title": "Flow-electrode capacitive deionization (FCDI) with microfiltration membranes for water reclamation from highly saline and dye-polluted wastewater"
+    },
+    {
+      "action": "skip-exists",
+      "slug": "10-1016-j-desal-2024-117313",
+      "title": "Flow electrode capacitive deionization with iron-based redox electrolyte"
+    },
+    {
+      "action": "skip-exists",
+      "slug": "10-1007-s11242-023-02051-y",
+      "title": "Convective Drying of Porous Media: Comparison of Phase-Field Simulations with Microfluidic Experiments"
+    },
+    {
+      "action": "skip-exists",
+      "slug": "10-1016-j-cej-2024-148749",
+      "title": "Coupled optical-electric monitoring of charge percolation events in carbon flow-electrodes"
+    },
+    {
+      "action": "skip-exists",
+      "slug": "10-1007-s43938-023-00039-0",
+      "title": "Foam control in biotechnological processes\u2014challenges and opportunities"
+    },
+    {
+      "action": "skip-exists",
+      "slug": "10-1016-j-electacta-2023-143755",
+      "title": "Tubular and bio-based carbons as binder-free gas diffusion electrodes for heterogeneous electro-Fenton to remove micropollutants"
+    },
+    {
+      "action": "skip-exists",
+      "slug": "10-1021-acs-macromol-3c01915",
+      "title": "In Situ Visualization of Polymerization-Induced Phase Separation for 3D-Printing of Porous Architectures"
     }
   ]
 }

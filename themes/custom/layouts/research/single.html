@@ -14,6 +14,11 @@
                     <strong>Published in:</strong> {{ .Params.publication }}
                 </div>
                 {{ end }}
+                {{ if .Params.presentation }}
+                <div class="research-presentation">
+                    <strong>Presented at:</strong> {{ .Params.presentation }}
+                </div>
+                {{ end }}
                 <div class="research-year">
                     <strong>Year:</strong> {{ .Params.publication_year | default (.Date.Format "2006") }}
                 </div>
